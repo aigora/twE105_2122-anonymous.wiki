@@ -1,4 +1,4 @@
-# WIKI SCAPE ROOM ESCAPA COMO PUEDAS:
+# WIKI SCAPE ROOM "YOU WILL DIE":
 
 ![](https://github.com/aigora/twE105_2122-anonymous/blob/master/Images/logo.png)
 
