@@ -71,34 +71,54 @@ Puedes abrir cajones para obtener materiales, crear herramientas para matar zomb
 
 ###### FUNCIONES DEL TRES EN RAYA
 
-`void clonarMatriz(char tableroOriginal[FILAS][COLUMNAS], char destino[FILAS][COLUMNAS]);`
+`void clonarMatriz(char tableroOriginal[FILAS][COLUMNAS], char destino[FILAS][COLUMNAS]);` Copia la matriz con las piezas que están ya puestas para poder seguir con la partida.
 
-`void limpiarTablero(char tablero[FILAS][COLUMNAS]);`
+`void limpiarTablero(char tablero[FILAS][COLUMNAS]);`  Quita las piezas del tablero para la siguiente partida.
 
-`void imprimirTablero(char tablero[FILAS][COLUMNAS]);`
+`void imprimirTablero(char tablero[FILAS][COLUMNAS]);` Imprime el tablero en pantalla.
 
-`int coordenadasVacias(int y, int x, char tablero[FILAS][COLUMNAS]);`
+`int coordenadasVacias(int y, int x, char tablero[FILAS][COLUMNAS]);`  Nos dice si el tablero está vacío en las coordenadas indicadas. 
 
-`void colocarPieza(int y, int x, char pieza, char tablero[FILAS][COLUMNAS]);`
+`void colocarPieza(int y, int x, char pieza, char tablero[FILAS][COLUMNAS]);`  Te permite colocar la pieza donde quieras.
 
-`int contarHaciaArriba(int x, int y, char jugador, char tablero[FILAS][COLUMNAS]);`
+`int contarHaciaArriba(int x, int y, char jugador, char tablero[FILAS][COLUMNAS]);`  Comprueba hacia arriba si hay tres piezas iguales.
 
-`int contarHaciaDerecha(int x, int y, char jugador, char tablero[FILAS][COLUMNAS]);`
+`int contarHaciaDerecha(int x, int y, char jugador, char tablero[FILAS][COLUMNAS]);`  Comprueba hacia la derecha si hay tres piezas iguales.
 
-`int contarHaciaArribaDerecha(int x, int y, char jugador, char tablero[FILAS][COLUMNAS]);`
+`int contarHaciaArribaDerecha(int x, int y, char jugador, char tablero[FILAS][COLUMNAS]);`  Comprueba en diagonal hacia arriba a la derecha si hay tres piezas iguales.
 
-`int contarHaciaAbajoDerecha(int x, int y, char jugador, char tablero[FILAS][COLUMNAS]);`
+`int contarHaciaAbajoDerecha(int x, int y, char jugador, char tablero[FILAS][COLUMNAS]);`  Comprueba en diagonal hacia abajo a la derecha si hay tres piezas iguales.
 
-`int comprobarSiGana(char jugador, char tablero[FILAS][COLUMNAS]);`
-`char oponenteDe(char jugador);`
-`void hablar(char *mensaje, char jugador);`
-`int empate(char tableroOriginal[FILAS][COLUMNAS]);`
-`int aleatorio_en_rango(int minimo, int maximo);`
+`int comprobarSiGana(char jugador, char tablero[FILAS][COLUMNAS]);` Comprueba si uno de los dos jugadores ha ganado.
+
+`char oponenteDe(char jugador);`  Devuelve el jugador contrario, es decir, si coloca pieza el jugador O, la proxima pieza será del jugador X.
+
+`void hablar(char *mensaje, char jugador);`  Imprime mensajes en pantalla a lo largo de la partida.
+
+`int empate(char tableroOriginal[FILAS][COLUMNAS]);` Si todos los huecos del tablero están ocupados ha habido un empate.
+
+`int aleatorio_en_rango(int minimo, int maximo);`  Devuelve un número aleatorio dentro de los rangos establecidos.
+
 `void obtenerCoordenadasAleatorias(char jugador, char tableroOriginal[FILAS][COLUMNAS], int *yDestino, int *xDestino);`
+Elige dos coordenadas aleatorias y válidas.
+
 `void coordenadasParaGanar(char jugador, char tableroOriginal[FILAS][COLUMNAS], int *yDestino, int *xDestino);`
-`int contarSinSaberCoordenadas(char jugador, char copiaTablero[FILAS][COLUMNAS]);`
-`void coordenadasParaMayorPuntaje(char jugador, char tableroOriginal[FILAS][COLUMNAS], int *yDestino, int *xDestino, int *conteo);`
-`void elegirCoordenadasCpu(char jugador, char tablero[FILAS][COLUMNAS], int *yDestino, int *xDestino);`
-`int iniciarJuego(int modo);`
-`char jugadorAleatorio();`
-`void tresenraya(int *i);`
+La máquina elige el mejor lugar para poner la pieza y ganar.
+
+`int contarSinSaberCoordenadas(char jugador, char copiaTablero[FILAS][COLUMNAS]);` Piensa cúal es la mejor posición, ésta función está dentro de otra.
+
+`void coordenadasParaMayorPuntaje(char jugador, char tableroOriginal[FILAS][COLUMNAS], int *yDestino, int *xDestino, int *conteo);` La máquina elige el mejor lugar para ganar, complementa a contar sin saber coordenadas.
+ 
+`void elegirCoordenadasCpu(char jugador, char tablero[FILAS][COLUMNAS], int *yDestino, int *xDestino);` La máquina elige coordenadas siguiendo los siguientes criterios:  
+   * 1. Ganar si se puede.
+   * 2. Hacer perder al oponente si está a punto de ganar.
+   * 3. Tomar el mejor movimiento del oponente (en donde obtiene el mayor puntaje).
+   * 4. Tomar mi mejor movimiento (en donde obtengo mayor puntaje).
+   * 5. Elegir la de la esquina superior izquierda (0,0).
+   * 6. Coordenadas aleatorias.
+
+`int iniciarJuego(int modo);`  Inicia el tres en raya.
+
+`char jugadorAleatorio();` Elige que jugador empieza de forma aleatoria.
+
+`void tresenraya(int *i);` Imprime el texto de la descripción del juego e inicia el juego mediante la función `iniciarJuego`.
