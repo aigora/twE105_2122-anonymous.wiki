@@ -1,5 +1,7 @@
 # WIKI SCAPE ROOM ESCAPA COMO PUEDAS:
 
+![](https://github.com/aigora/punto_inicio/blob/master/images/Ejemplo_Wiki.png)
+
 ## INTRODUCCIÓN:
 
 Hemos desarrollado el código de un scape room, implementando diferentes detalles que comentaremos más adelante que han hecho el juego, interactivo e interesante.
