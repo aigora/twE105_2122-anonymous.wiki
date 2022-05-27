@@ -15,8 +15,7 @@ Por lo tanto estamos muy contentos con el resultado final del trabajo, ya que ha
 QQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ 
 * Ir a cada una de las habitaciones que hemos implementado: jardín, baño, dormitorio, carpintería y salida.
 * Encontrar zombies, pero no te preocupes, puedes atacarles o si tienes suerte huir de ellos.
-
-*Vallar ventanas para evitar que puedan entrar los zombies.
+* Vallar ventanas para evitar que puedan entrar los zombies.
 * Recuperar vida comiendo chocolatinas o relajándote en el baño.
 * Crear herramientas para talar árboles, atacar zombies o tapiar ventanas.
 * Minijuegos para conseguir recursos, como el tres en raya, el piedra, papel o tijera y encuentra el número aleatorio.
