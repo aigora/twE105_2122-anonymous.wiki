@@ -131,7 +131,7 @@ La máquina elige el mejor lugar para poner la pieza y ganar.
 ## FICHEROS
 
 Hemos creado un fichero que hemos utilizado para guardar la partida en caso de que no puedas continuar jugando al juego.
-QQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ
+![](https://github.com/aigora/twE105_2122-anonymous/blob/master/Images/guardar%20partida.png)
 En la función `void juego();` hemos incorporado un fichero de lectura que almacena los datos de la partida según el siguiente orden:
    * 1. Objetos de la mochila (guardados en una estructura).
    * 2. Herramientas (guardadas en otra estructura).
