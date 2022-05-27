@@ -35,6 +35,8 @@ En cada habitación podrás realizar una actividad diferente:
 * Salida: te enfrentarás al jefe en un piedra, papel o tijera. Si consigues vencerle y tienes todos los dígitos del código, podrás escapar. 
 
 ## FUNCIONES
+
+###### FUNCIONES DEL SCAPE ROOM
 `void juego();` Esta es la función principal, genera los objetos que tienes al principio y es en la que está el fichero donde se guardan las partidas y te lleva al resto de funciones importantes como ir, observar...
 También genera de forma aleatoria el número de cofres y ventanas que van a aparecer en la partida, para que cada partida sea diferente y personalizada.
 
