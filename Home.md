@@ -72,14 +72,23 @@ Puedes abrir cajones para obtener materiales, crear herramientas para matar zomb
 ###### FUNCIONES DEL TRES EN RAYA
 
 `void clonarMatriz(char tableroOriginal[FILAS][COLUMNAS], char destino[FILAS][COLUMNAS]);`
+
 `void limpiarTablero(char tablero[FILAS][COLUMNAS]);`
+
 `void imprimirTablero(char tablero[FILAS][COLUMNAS]);`
+
 `int coordenadasVacias(int y, int x, char tablero[FILAS][COLUMNAS]);`
+
 `void colocarPieza(int y, int x, char pieza, char tablero[FILAS][COLUMNAS]);`
+
 `int contarHaciaArriba(int x, int y, char jugador, char tablero[FILAS][COLUMNAS]);`
+
 `int contarHaciaDerecha(int x, int y, char jugador, char tablero[FILAS][COLUMNAS]);`
+
 `int contarHaciaArribaDerecha(int x, int y, char jugador, char tablero[FILAS][COLUMNAS]);`
+
 `int contarHaciaAbajoDerecha(int x, int y, char jugador, char tablero[FILAS][COLUMNAS]);`
+
 `int comprobarSiGana(char jugador, char tablero[FILAS][COLUMNAS]);`
 `char oponenteDe(char jugador);`
 `void hablar(char *mensaje, char jugador);`
