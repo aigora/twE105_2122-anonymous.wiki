@@ -12,7 +12,7 @@ Por lo tanto estamos muy contentos con el resultado final del trabajo, ya que ha
 ## FUNCIONALIDADES IMPLEMENTADAS 
 
 * Observar diferentes parámetros como la salud que te queda, los objetos que llevas guardados en la mochila, las herramientas que has creado y los números del código que has conseguido (necesitarás el código para ganar el juego).
-![]https://github.com/aigora/twE105_2122-anonymous/blob/master/Images/observar.png
+![](https://github.com/aigora/twE105_2122-anonymous/blob/master/Images/observar.png)
 * Ir a cada una de las habitaciones que hemos implementado: jardín, baño, dormitorio, carpintería y salida.
 * Encontrar zombies, pero no te preocupes, puedes atacarles o si tienes suerte huir de ellos.
 * Vallar ventanas para evitar que puedan entrar los zombies.
