@@ -122,3 +122,27 @@ La máquina elige el mejor lugar para poner la pieza y ganar.
 `char jugadorAleatorio();` Elige que jugador empieza de forma aleatoria.
 
 `void tresenraya(int *i);` Imprime el texto de la descripción del juego e inicia el juego mediante la función `iniciarJuego`.
+
+## FICHEROS
+
+Hemos creado un fichero que hemos utilizado para guardar la partida en caso de que no puedas continuar jugando al juego.
+En la función `void juego();` hemos incorporado un fichero de lectura que almacena los datos de la partida según el siguiente orden:
+   * 1. Objetos de la mochila (guardados en una estructura).
+   * 2. Herramientas (guardadas en otra estructura).
+   * 3. Los puntos de vida que tenemos.
+   * 4. El número de ventanas que hay en cada habitación (almacenadas en un vector).
+   * 5. El número de cajones que hay en cada habitación (almacenadas en un vector).
+   * 6. Los dígitos del código (almacenados en un vector).
+
+ FILE *guardado;
+guardado = fopen("guardado.txt", "r");
+    fscanf(guardado, "%i,%i,%i,%i,%i,%i,%i,%i,%i,%i,%i,%i,%i,%i,%i,%i,%i", &mochila.palo, &mochila.cinta, &mochila.cristal, &mochila.chocolate, &mochila.piedra, &mochila.hacha, &mochila.cuchillo, &mochila.martillo, &salud, &ventanas[0], &ventanas[1], &ventanas[2], &cajones[0], &cajones[1], &codigo[0], &codigo[1], &codigo[2]);
+    fclose(guardado);
+
+Todos los datos son guardados en un archivo de texto y el criterio de separación ha sido la coma.
+Al empezar a jugar la próxima vez te pregunta si quieres jugar una partida nueva o quieres reanudar la anterior, si eliges la segunda opción abre el fichero anterior y lee los datos.
+Si prefieres empezar una partida nueva, abre el fichero en modo escritura y pone todos los parámetros a 0 para borrar los datos guardados.
+FILE *p;
+p = fopen("guardado.txt", "w");
+        fprintf(p, "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0");
+        fclose(p);
