@@ -14,7 +14,8 @@ Por lo tanto estamos muy contentos con el resultado final del trabajo, ya que ha
 * Observar diferentes parámetros como la salud que te queda, los objetos que llevas guardados en la mochila, las herramientas que has creado y los números del código que has conseguido (necesitarás el código para ganar el juego).
 QQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ 
 * Ir a cada una de las habitaciones que hemos implementado: jardín, baño, dormitorio, carpintería y salida.
-* Encontrar zombies, pero no te preocupes, puedes atacar o si tienes suerte huir de ellos.
+* Encontrar zombies, pero no te preocupes, puedes atacarles o si tienes suerte huir de ellos.
+
 *Vallar ventanas para evitar que puedan entrar los zombies.
 * Recuperar vida comiendo chocolatinas o relajándote en el baño.
 * Crear herramientas para talar árboles, atacar zombies o tapiar ventanas.
