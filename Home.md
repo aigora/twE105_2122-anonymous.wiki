@@ -10,15 +10,16 @@ Nuestros objetivos al inicio del trabajo eran hacer del juego una experiencia di
 Más específicamente queríamos implementar niveles de dificultad pero a medida que avanzábamos nuestros objetivos se hicieron más ambiciosos e introducimos zombies que incrementaban la dificultad y hacían la trama más interesante.
 Por lo tanto estamos muy contentos con el resultado final del trabajo, ya que ha superado por completo nuestras espectativas iniciales.
 ## FUNCIONALIDADES IMPLEMENTADAS 
-* Seleccionar el color del texto y del fondo en el menú de opciones al principio del juego, para jugar con los colores que más te gusten.
+
 * Observar diferentes parámetros como la salud que te queda, los objetos que llevas guardados en la mochila, las herramientas que has creado y los números del código que has conseguido (necesitarás el código para ganar el juego).
-//meter fotos 
+QQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ 
 * Ir a cada una de las habitaciones que hemos implementado: jardín, baño, dormitorio, carpintería y salida.
 * Encontrar zombies, pero no te preocupes, puedes atacar o si tienes suerte huir de ellos.
 *Vallar ventanas para evitar que puedan entrar los zombies.
 * Recuperar vida comiendo chocolatinas o relajándote en el baño.
 * Crear herramientas para talar árboles, atacar zombies o tapiar ventanas.
 * Minijuegos para conseguir recursos, como el tres en raya, el piedra, papel o tijera y encuentra el número aleatorio.
+QQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ
 * Guardar partida para poder continuir desde dónde lo habías dejado en otro momento.
 ## TUTORIAL
 
@@ -130,6 +131,7 @@ La máquina elige el mejor lugar para poner la pieza y ganar.
 ## FICHEROS
 
 Hemos creado un fichero que hemos utilizado para guardar la partida en caso de que no puedas continuar jugando al juego.
+QQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ
 En la función `void juego();` hemos incorporado un fichero de lectura que almacena los datos de la partida según el siguiente orden:
    * 1. Objetos de la mochila (guardados en una estructura).
    * 2. Herramientas (guardadas en otra estructura).
