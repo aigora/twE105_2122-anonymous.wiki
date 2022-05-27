@@ -34,5 +34,62 @@ En cada habitación podrás realizar una actividad diferente:
 * Dormitorio: aquí reaparecerás cuando mueras, puedes conseguir materiales de los cajones y hay un dispensador por si no tienes más cajones y necesitas materiales.
 * Salida: te enfrentarás al jefe en un piedra, papel o tijera. Si consigues vencerle y tienes todos los dígitos del código, podrás escapar. 
 
+## FUNCIONES
+`void juego();` Esta es la función principal, genera los objetos que tienes al principio y es en la que está el fichero donde se guardan las partidas y te lleva al resto de funciones importantes como ir, observar...
+También genera de forma aleatoria el número de cofres y ventanas que van a aparecer en la partida, para que cada partida sea diferente y personalizada.
 
+`void observar(int eleccion, objetos mochila, int *salud1, int codigo[3]);`  Sirve para observar los diferentes parámetros: objetos de la mochila, las herramientas, el mapa o la salud.
 
+`void mostrarmochila(objetos mochila);`   Imprime los objetos de la mochila, que forman parte de una estructura.
+
+`void mostrarherramientas(objetos mochila);`   Imprime las herramientas, que forman parte de una estructura.
+
+`void mapa();` Imprime el mapa.
+
+`void salud_(int *salud2);`  Imprime la salud que se introduce mediante un puntero.
+
+`objetos ir(objetos mochila, int *salud, int i, int *ventanas, int *cajones, int *codigo);`  Sirve para ir a todas las habitaciones, hemos metido la salud, número de ventanas y cajones y el código mediante punteros.
+
+`objetos jardin(objetos mochila, int *salud4, int *ventanasjardin, int *codigo);` Puedes comer, talar árboles ganando el minijuego de acertar el número al azar, arreglar vallas y abrir el cofre para conseguir un dígito del código.
+
+`int bano(objetos mochila, int salud, int *ventanasbano, int *codigo);` puedes recuperar vida, vallar ventanas y abrir el cofre para conseguir un dígito del código.
+
+`objetos dormitorio(objetos mochila, int *salud7, int *cajonesdormitorio);` Puedes abrir cajones para conseguir materiales o usar el dispensador si se te acaban.
+
+`objetos carpinteria(objetos mochila, int *salud6, int *ventanascarpinteria, int *cajonescarpinteria, int *codigo);`
+Puedes abrir cajones para obtener materiales, crear herramientas para matar zombies, vallar ventanas y abrir el cofre para conseguir un dígito del código.
+
+`objetos crear(objetos mochila);` Se usa dentro de la función de la carpintería y sirve para crear las herramientas.
+
+`objetos cajones(objetos cajon);` Genera de forma aleatoria los objetos que aparecen en los cajones.
+
+`objetos agarrar(objetos mochila);` Sirve para coger todos los objetos o por el contrario seleccionar aquellos que te interesa recoger y se usa dentro de las habitaciones que tienen cajones.
+
+`objetos zombies(objetos mochila,int i, int *salud5);` Genera zombies aleatorios si hay ventanas y nos permite huir o atacarle.
+
+`objetos muerte(objetos mochila, int *salud);`  Te quita tus objetos cuando mueres.
+
+###### FUNCIONES DEL TRES EN RAYA
+
+`void clonarMatriz(char tableroOriginal[FILAS][COLUMNAS], char destino[FILAS][COLUMNAS]);`
+`void limpiarTablero(char tablero[FILAS][COLUMNAS]);`
+`void imprimirTablero(char tablero[FILAS][COLUMNAS]);`
+`int coordenadasVacias(int y, int x, char tablero[FILAS][COLUMNAS]);`
+`void colocarPieza(int y, int x, char pieza, char tablero[FILAS][COLUMNAS]);`
+`int contarHaciaArriba(int x, int y, char jugador, char tablero[FILAS][COLUMNAS]);`
+`int contarHaciaDerecha(int x, int y, char jugador, char tablero[FILAS][COLUMNAS]);`
+`int contarHaciaArribaDerecha(int x, int y, char jugador, char tablero[FILAS][COLUMNAS]);`
+`int contarHaciaAbajoDerecha(int x, int y, char jugador, char tablero[FILAS][COLUMNAS]);`
+`int comprobarSiGana(char jugador, char tablero[FILAS][COLUMNAS]);`
+`char oponenteDe(char jugador);`
+`void hablar(char *mensaje, char jugador);`
+`int empate(char tableroOriginal[FILAS][COLUMNAS]);`
+`int aleatorio_en_rango(int minimo, int maximo);`
+`void obtenerCoordenadasAleatorias(char jugador, char tableroOriginal[FILAS][COLUMNAS], int *yDestino, int *xDestino);`
+`void coordenadasParaGanar(char jugador, char tableroOriginal[FILAS][COLUMNAS], int *yDestino, int *xDestino);`
+`int contarSinSaberCoordenadas(char jugador, char copiaTablero[FILAS][COLUMNAS]);`
+`void coordenadasParaMayorPuntaje(char jugador, char tableroOriginal[FILAS][COLUMNAS], int *yDestino, int *xDestino, int *conteo);`
+`void elegirCoordenadasCpu(char jugador, char tablero[FILAS][COLUMNAS], int *yDestino, int *xDestino);`
+`int iniciarJuego(int modo);`
+`char jugadorAleatorio();`
+`void tresenraya(int *i);`
