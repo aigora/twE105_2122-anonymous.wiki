@@ -1,6 +1,6 @@
 # WIKI SCAPE ROOM ESCAPA COMO PUEDAS:
 
-![](https://github.com/aigora/punto_inicio/blob/master/images/Ejemplo_Wiki.png)
+![](https://github.com/aigora/twE105_2122-anonymous/blob/master/Images/logo.png)
 
 ## INTRODUCCIÓN:
 
