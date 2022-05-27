@@ -9,6 +9,7 @@ Más específicamente queríamos implementar niveles de dificultad pero a medida
 Por lo tanto estamos muy contentos con el resultado final del trabajo, ya que ha superado por completo nuestras espectativas iniciales.
 ## FUNCIONALIDADES IMPLEMENTADAS 
 -Puedes seleccionar el color del texto y del fondo en el menú de opciones al principio del juego, para jugar con los colores que más te gusten.
--Puedes observar diferentes parámetros como la salud que te queda, los objetos que llevas guardados en la mochila, 
+-Puedes observar diferentes parámetros como la salud que te queda, los objetos que llevas guardados en la mochila, las herramientas que has creado y los números del código que has conseguido (necesitarás el código para ganar el juego).
+//meter fotos 
 
 
